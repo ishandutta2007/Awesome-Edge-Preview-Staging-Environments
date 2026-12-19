@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021" />
+      <stop offset="50%" stop-color="#131b3a" />
+      <stop offset="100%" stop-color="#1b1438" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Animated Orbs (Background) -->
+  <circle cx="220" cy="90" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;130;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="230" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;180;230" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Animated Edge-to-Preview Flow Lines (Background) -->
+  <g fill="none" stroke-width="2" stroke-opacity="0.35">
+    <path d="M 40 270 Q 300 220 600 265 T 1160 250" stroke="#38bdf8" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 60 55 Q 350 95 650 50 T 1140 70" stroke="#c084fc" stroke-dasharray="8 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="36" dur="3s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Status Nodes (Edges) -->
+  <g>
+    <circle cx="110" cy="262" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1090" cy="64" r="5" fill="#c084fc">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground: Title, Subtitle & Feature Pills (Painted Last so Always Visible) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="118" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Edge Preview &amp; Staging Environments
+    </text>
+    <rect x="380" y="134" width="440" height="3" rx="1.5" fill="url(#accentGrad)" />
+    <text x="600" y="170" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Ephemeral Environment Engines
+    </text>
+
+    <!-- Feature Pills -->
+    <g font-size="13" font-weight="600">
+      <rect x="215" y="202" width="170" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6" />
+      <text x="300" y="222" fill="#e0f2fe">PR Preview URLs</text>
+
+      <rect x="405" y="202" width="185" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.6" />
+      <text x="497.5" y="222" fill="#e0e7ff">EaaS &amp; Edge Staging</text>
+
+      <rect x="610" y="202" width="180" height="30" rx="15" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.6" />
+      <text x="700" y="222" fill="#f3e8ff">CoW DB Branching</text>
+
+      <rect x="810" y="202" width="175" height="30" rx="15" fill="#1e293b" stroke="#34d399" stroke-opacity="0.6" />
+      <text x="897.5" y="222" fill="#d1fae5">Tunneling Proxies</text>
+    </g>
+  </g>
+</svg>
