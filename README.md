@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Pages & Workers Preview URLs](https://cloudflare.com)**  
-
-  Edge preview platform generating unique `*.pages.dev` and Workers version preview URLs for every Git commit and branch with Cloudflare Access zero-trust authentication.
-
-
-
-- **[Vercel Preview Deployments](https://vercel.com)**  
-
-  Industry-benchmark frontend and full-stack preview workflow providing instant immutable URLs per pull request, live collaborative comments overlay, and Edge Middleware support.
-
-
-
-- **[Netlify Deploy Previews](https://netlify.com)**  
-
-  Automated Git-triggered preview builder creating isolated staging builds with a built-in Collaborative Deploy Preview drawer for visual feedback and issue syncing.
-
-
-
-- **[Render Preview Environments](https://render.com)**  
-
-  Full-stack cloud preview system spinning up isolated copies of web services, background workers, and PostgreSQL databases automatically for every pull request.
-
-
-
-- **[Railway PR Environments](https://railway.com)**  
-
-  Instant ephemeral infrastructure platform cloning multi-service canvases and attached databases per pull request with automatic teardown on PR close.
-
-
-
-- **[Heroku Review Apps](https://heroku.com)**  
-
-  Pioneering ephemeral app feature creating disposable Heroku dynos and add-on databases from `app.json` manifests for every open GitHub pull request.
-
-
-
-- **[Coherence](https://withcoherence.com)**  
-
-  Full-stack cloud development and preview platform automating ephemeral pull-request environments, cloud IDEs, and CI/CD pipelines directly inside your own AWS or GCP account.
-
-
-
-- **[Bunnyshell](https://bunnyshell.com)**  
-
-  Environments-as-a-Service (EaaS) platform orchestrating full-stack preview, staging, and development environments across Kubernetes clusters and multi-cloud services.
-
-
-
-- **[Release (Release.com)](https://release.com)**  
-
-  Ephemeral Environments-as-a-Service platform automating isolated full-stack PR previews, seeded database snapshots, and single-tenant staging sandboxes on AWS/GCP.
-
-
-
-- **[Okteto](https://okteto.com)**  
-
-  Cloud-native development and preview environment platform spinning up pre-configured Kubernetes namespaces per pull request with instant container hot-reloading.
+| Product | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Pages & Workers Preview URLs](https://cloudflare.com)** | Edge preview platform generating unique `*.pages.dev` and Workers version preview URLs for every Git commit and branch with Cloudflare Access zero-trust authentication. | Workers Paid starts at **$5/mo** (10M requests/mo, 30M CPU ms/mo) | **Free forever:** Unlimited static bandwidth, 500 builds/mo, 1 concurrent build, 100,000 Workers/Functions requests/day (10 ms CPU time/invocation) |
+| **[Vercel Preview Deployments](https://vercel.com)** | Industry-benchmark frontend and full-stack preview workflow providing instant immutable URLs per pull request, live collaborative comments overlay, and Edge Middleware support. | Pro starts at **$20/mo per seat** (includes $20 usage credit) | **Hobby (Free forever, non-commercial):** 100 deployments/day, 100 GB bandwidth/mo, 1M CDN requests & function invocations/mo, 4 CPU-hours/mo, 1 GB Blob storage |
+| **[Netlify Deploy Previews](https://netlify.com)** | Automated Git-triggered preview builder creating isolated staging builds with a built-in Collaborative Deploy Preview drawer for visual feedback and issue syncing. | Personal starts at **$9/mo** (1,000 credits); Pro starts at **$20/mo** (3,000 credits, unlimited members) | **Free forever:** 300 credits/mo (hard cap; 15 credits/prod deploy, 20 credits/GB bandwidth, preview deploys free), 1 owner, 1 concurrent build, 1-day log retention |
+| **[Render Preview Environments](https://render.com)** | Full-stack cloud preview system spinning up isolated copies of web services, background workers, and PostgreSQL databases automatically for every pull request. | Pro starts at **$25/mo per workspace** (unlimited seats); paid compute starts at **$7/mo** (web) / **$6/mo** (Postgres) | **Hobby (Free forever):** 1 seat, 25 services max, 5 GB bandwidth/mo, 500 build mins/mo; free web services spin down after 15 mins idle; free Postgres (1 GB) expires after 30 days |
+| **[Railway PR Environments](https://railway.com)** | Instant ephemeral infrastructure platform cloning multi-service canvases and attached databases per pull request with automatic teardown on PR close. | Hobby starts at **$5/mo** (includes $5 usage credit); Pro starts at **$20/mo** (includes $20 usage credit) | **30-day Free Trial:** $5 one-time credit (no card required, max 5 projects, 2 vCPU/1 GB RAM). **Ongoing Free Plan:** $1/mo credit, 1 project, 3 services max, 0.5 GB RAM, sleeps when idle |
+| **[Heroku Review Apps](https://heroku.com)** | Pioneering ephemeral app feature creating disposable Heroku dynos and add-on databases from `app.json` manifests for every open GitHub pull request. | Eco Dyno starts at **$5/mo** (1,000 shared dyno hours); Basic Dyno starts at **$7/mo** (always-on); Postgres Essential-0 starts at **$5/mo** | **No permanent free tier or free trial** (discontinued); Eco dynos ($5/mo) sleep after 30 mins of inactivity |
+| **[Coherence](https://withcoherence.com)** | Full-stack cloud development and preview platform automating ephemeral pull-request environments, cloud IDEs, and CI/CD pipelines directly inside your own AWS or GCP account. | **Custom / Request-a-Quote** (no public self-serve pricing tiers) | **No self-serve free tier**; requires contacting sales for a custom evaluation/PoC |
+| **[Bunnyshell](https://bunnyshell.com)** | Environments-as-a-Service (EaaS) platform orchestrating full-stack preview, staging, and development environments across Kubernetes clusters and multi-cloud services. | Startup Pay-As-You-Go starts at **$0.007/min** (~$0.42/hr) per active environment (unlimited users; $0 when stopped) | **14-day Free Trial** (no credit card required, full-feature access including preview environments, CI/CD, and BYOC) |
+| **[Release (Release.com)](https://release.com)** | Ephemeral Environments-as-a-Service platform automating isolated full-stack PR previews, seeded database snapshots, and single-tenant staging sandboxes on AWS/GCP. | **Custom / Enterprise Quote** (usage-based on environment volume & concurrency; no public fixed tiers) | **No self-serve free tier**; operates via a **book-a-demo / PoC** evaluation with their engineering team |
+| **[Okteto](https://okteto.com)** | Cloud-native development and preview environment platform spinning up pre-configured Kubernetes namespaces per pull request with instant container hot-reloading. | Scale & Enterprise are **Custom Quote** (per-seat, billed annually; no public dollar figures) | **Starter Tier (Free forever, self-hosted):** Renewable 1-year license key, up to **5 users**, max **500 environments/mo**, no credit card required |
 
 
 
