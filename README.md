@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Edge-Preview-Staging-Environments/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Edge-Preview-Staging-Environments?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Edge-Preview-Staging-Environments/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Edge-Preview-Staging-Environments?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Edge-Preview-Staging-Environments/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandttta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -61,78 +61,78 @@ The sector is **moderately to highly fragmented** rather than winner-take-all: h
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[frp (`fatedier/frp`)](https://github.com/fatedier/frp)** <a href="https://github.com/fatedier/frp/stargazers"><img src="https://img.shields.io/github/stars/fatedier/frp?style=social&color=white" alt="GitHub stars"></a>  
+- **[frp (`fatedier/frp`)](https://github.com/fatedier/frp)** <a href="https://github.com/fatedier/frp/stargazers"><img src="https://img.shields.io/github/stars/fatedier/frp?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, self-hosted open-source reverse proxy tunnel written in Go enabling developers to expose local staging builds to public HTTPS edge preview URLs securely.
 
-- **[act (`nektos/act`)](https://github.com/nektos/act)** <a href="https://github.com/nektos/act/stargazers"><img src="https://img.shields.io/github/stars/nektos/act?style=social&color=white" alt="GitHub stars"></a>  
+- **[act (`nektos/act`)](https://github.com/nektos/act)** <a href="https://github.com/nektos/act/stargazers"><img src="https://img.shields.io/github/stars/nektos/act?style=social&color=white" alt="GitHub_Stars"></a>  
   Run GitHub Actions locally and pair with self-hosted Git forges (Gitea / Forgejo) to build, deploy, and post preview environment URLs directly onto pull requests.
 
-- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** <a href="https://github.com/coollabsio/coolify/stargazers"><img src="https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white" alt="GitHub stars"></a>  
+- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** <a href="https://github.com/coollabsio/coolify/stargazers"><img src="https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white" alt="GitHub_Stars"></a>  
   Flagship open-source, self-hostable Vercel, Netlify, and Heroku alternative featuring automatic GitHub/GitLab Pull Request preview deployments, wildcard SSL domains, and auto-cleanup.
 
-- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** <a href="https://github.com/traefik/traefik/stargazers"><img src="https://img.shields.io/github/stars/traefik/traefik?style=social&color=white" alt="GitHub stars"></a>  
+- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** <a href="https://github.com/traefik/traefik/stargazers"><img src="https://img.shields.io/github/stars/traefik/traefik?style=social&color=white" alt="GitHub_Stars"></a>  
   Cloud-native open-source edge router and reverse proxy automatically discovering ephemeral Docker/Kubernetes preview containers and issuing wildcard Let's Encrypt TLS certificates.
 
-- **[Dokploy (`Dokploy/dokploy`)](https://github.com/Dokploy/dokploy)** <a href="https://github.com/Dokploy/dokploy/stargazers"><img src="https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white" alt="GitHub stars"></a>  
+- **[Dokploy (`Dokploy/dokploy`)](https://github.com/Dokploy/dokploy)** <a href="https://github.com/Dokploy/dokploy/stargazers"><img src="https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern open-source Platform-as-a-Service built on Docker and Traefik supporting automated pull request preview environments, Docker Compose stacks, and multi-node deployments.
 
-- **[SST (`sst/sst`)](https://github.com/sst/sst)** <a href="https://github.com/sst/sst/stargazers"><img src="https://img.shields.io/github/stars/sst/sst?style=social&color=white" alt="GitHub stars"></a>  
+- **[SST (`sst/sst`)](https://github.com/sst/sst)** <a href="https://github.com/sst/sst/stargazers"><img src="https://img.shields.io/github/stars/sst/sst?style=social&color=white" alt="GitHub_Stars"></a>  
   Full-stack infrastructure-as-code framework enabling instant, isolated per-developer and per-PR stage environments on AWS and Cloudflare with live Lambda/edge reloading.
 
-- **[Dolt (`dolthub/dolt`)](https://github.com/dolthub/dolt)** <a href="https://github.com/dolthub/dolt/stargazers"><img src="https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white" alt="GitHub stars"></a>  
+- **[Dolt (`dolthub/dolt`)](https://github.com/dolthub/dolt)** <a href="https://github.com/dolthub/dolt/stargazers"><img src="https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source SQL database with Git-like branching, cloning, diffing, and merging—allowing every edge preview environment to spin up an isolated database branch instantaneously.
 
-- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** <a href="https://github.com/argoproj/argo-cd/stargazers"><img src="https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white" alt="GitHub stars"></a>  
+- **[Argo CD (`argoproj/argo-cd`)](https://github.com/argoproj/argo-cd)** <a href="https://github.com/argoproj/argo-cd/stargazers"><img src="https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF graduated declarative GitOps controller featuring a native Pull Request Generator and ApplicationSets that dynamically provision and delete isolated Kubernetes preview environments per PR.
 
-- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** <a href="https://github.com/neondatabase/neon/stargazers"><img src="https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white" alt="GitHub stars"></a>  
+- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** <a href="https://github.com/neondatabase/neon/stargazers"><img src="https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source serverless PostgreSQL storage and compute engine supporting instant copy-on-write database branching for isolated pull request preview environments.
 
-- **[Cloudflared (`cloudflare/cloudflared`)](https://github.com/cloudflare/cloudflared)** <a href="https://github.com/cloudflare/cloudflared/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white" alt="GitHub stars"></a>  
+- **[Cloudflared (`cloudflare/cloudflared`)](https://github.com/cloudflare/cloudflared)** <a href="https://github.com/cloudflare/cloudflared/stargazers"><img src="https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source Cloudflare Tunnel client creating outbound-only encrypted tunnels from local or private staging environments directly to Cloudflare's global edge with zero open firewall ports.
 
-- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** <a href="https://github.com/caprover/caprover/stargazers"><img src="https://img.shields.io/github/stars/caprover/caprover?style=social&color=white" alt="GitHub stars"></a>  
+- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** <a href="https://github.com/caprover/caprover/stargazers"><img src="https://img.shields.io/github/stars/caprover/caprover?style=social&color=white" alt="GitHub_Stars"></a>  
   Lightweight open-source PaaS supporting webhook-triggered branch deployments and automated SSL subdomains for staging environments.
 
-- **[bore (`ekzhang/bore`)](https://github.com/ekzhang/bore)** <a href="https://github.com/ekzhang/bore/stargazers"><img src="https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white" alt="GitHub stars"></a>  
+- **[bore (`ekzhang/bore`)](https://github.com/ekzhang/bore)** <a href="https://github.com/ekzhang/bore/stargazers"><img src="https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white" alt="GitHub_Stars"></a>  
   Minimalist, modern open-source TCP tunnel written in Rust for exposing local development servers to public edge endpoints with zero configuration.
 
-- **[vCluster (`loft-sh/vcluster`)](https://github.com/loft-sh/vcluster)** <a href="https://github.com/loft-sh/vcluster/stargazers"><img src="https://img.shields.io/github/stars/loft-sh/vcluster?style=social&color=white" alt="GitHub stars"></a>  
+- **[vCluster (`loft-sh/vcluster`)](https://github.com/loft-sh/vcluster)** <a href="https://github.com/loft-sh/vcluster/stargazers"><img src="https://img.shields.io/github/stars/loft-sh/vcluster?style=social&color=white" alt="GitHub_Stars"></a>  
   Lightweight virtual Kubernetes clusters running inside namespaces of a host cluster—ideal for spinning up isolated, multi-tenant ephemeral PR and staging clusters in seconds.
 
-- **[Tilt (`tilt-dev/tilt`)](https://github.com/tilt-dev/tilt)** <a href="https://github.com/tilt-dev/tilt/stargazers"><img src="https://img.shields.io/github/stars/tilt-dev/tilt?style=social&color=white" alt="GitHub stars"></a>  
+- **[Tilt (`tilt-dev/tilt`)](https://github.com/tilt-dev/tilt)** <a href="https://github.com/tilt-dev/tilt/stargazers"><img src="https://img.shields.io/github/stars/tilt-dev/tilt?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source multi-service development environment orchestrator building, updating, and live-reloading microservice stacks across local and remote staging Kubernetes clusters.
 
-- **[ExternalDNS (`kubernetes-sigs/external-dns`)](https://github.com/kubernetes-sigs/external-dns)** <a href="https://github.com/kubernetes-sigs/external-dns/stargazers"><img src="https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white" alt="GitHub stars"></a>  
+- **[ExternalDNS (`kubernetes-sigs/external-dns`)](https://github.com/kubernetes-sigs/external-dns)** <a href="https://github.com/kubernetes-sigs/external-dns/stargazers"><img src="https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF controller automatically creating and cleaning up temporary DNS records whenever ephemeral preview Ingresses are created or destroyed.
 
-- **[Flux CD (`fluxcd/flux2`)](https://github.com/fluxcd/flux2)** <a href="https://github.com/fluxcd/flux2/stargazers"><img src="https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white" alt="GitHub stars"></a>  
+- **[Flux CD (`fluxcd/flux2`)](https://github.com/fluxcd/flux2)** <a href="https://github.com/fluxcd/flux2/stargazers"><img src="https://img.shields.io/github/stars/fluxcd/flux2?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF open-source GitOps toolkit paired with Flagger to automate header-based canary routing, A/B staging tests, and ephemeral branch preview deployments on Kubernetes.
 
-- **[Telepresence (`telepresenceio/telepresence`)](https://github.com/telepresenceio/telepresence)** <a href="https://github.com/telepresenceio/telepresence/stargazers"><img src="https://img.shields.io/github/stars/telepresenceio/telepresence?style=social&color=white" alt="GitHub stars"></a>  
+- **[Telepresence (`telepresenceio/telepresence`)](https://github.com/telepresenceio/telepresence)** <a href="https://github.com/telepresenceio/telepresence/stargazers"><img src="https://img.shields.io/github/stars/telepresenceio/telepresence?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF open-source tool enabling developers to intercept live traffic from a shared staging Kubernetes cluster to a local service while keeping all upstream/downstream dependencies in-cluster.
 
-- **[mirrord (`metalbear-co/mirrord`)](https://github.com/metalbear-co/mirrord)** <a href="https://github.com/metalbear-co/mirrord/stargazers"><img src="https://img.shields.io/github/stars/metalbear-co/mirrord?style=social&color=white" alt="GitHub stars"></a>  
+- **[mirrord (`metalbear-co/mirrord`)](https://github.com/metalbear-co/mirrord)** <a href="https://github.com/metalbear-co/mirrord/stargazers"><img src="https://img.shields.io/github/stars/metalbear-co/mirrord?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern open-source developer tool written in Rust that mirrors live staging Kubernetes traffic, environment variables, and volumes directly into your local process—eliminating heavy per-PR staging duplicates.
 
-- **[DevSpace (`devspace-sh/devspace`)](https://github.com/devspace-sh/devspace)** <a href="https://github.com/devspace-sh/devspace/stargazers"><img src="https://img.shields.io/github/stars/devspace-sh/devspace?style=social&color=white" alt="GitHub stars"></a>  
+- **[DevSpace (`devspace-sh/devspace`)](https://github.com/devspace-sh/devspace)** <a href="https://github.com/devspace-sh/devspace/stargazers"><img src="https://img.shields.io/github/stars/devspace-sh/devspace?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF open-source developer tool for Kubernetes automating ephemeral preview namespace deployment, hot-reloading, and port-forwarding from a single `devspace.yaml`.
 
-- **[Kubero (`kubero-dev/kubero`)](https://github.com/kubero-dev/kubero)** <a href="https://github.com/kubero-dev/kubero/stargazers"><img src="https://img.shields.io/github/stars/kubero-dev/kubero?style=social&color=white" alt="GitHub stars"></a>  
+- **[Kubero (`kubero-dev/kubero`)](https://github.com/kubero-dev/kubero)** <a href="https://github.com/kubero-dev/kubero/stargazers"><img src="https://img.shields.io/github/stars/kubero-dev/kubero?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source Heroku-like PaaS built natively on Kubernetes offering automated Review Apps per pull request, pipeline promotion (Review -> Stage -> Prod), and add-on operators.
 
-- **[Garden (`garden-io/garden`)](https://github.com/garden-io/garden)** <a href="https://github.com/garden-io/garden/stargazers"><img src="https://img.shields.io/github/stars/garden-io/garden?style=social&color=white" alt="GitHub stars"></a>  
+- **[Garden (`garden-io/garden`)](https://github.com/garden-io/garden)** <a href="https://github.com/garden-io/garden/stargazers"><img src="https://img.shields.io/github/stars/garden-io/garden?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source automation framework for Kubernetes development and CI that spins up on-demand, production-like preview and integration testing environments with smart build caching.
 
-- **[DBLab Engine (`postgres-ai/database-lab-engine`)](https://github.com/postgres-ai/database-lab-engine)** <a href="https://github.com/postgres-ai/database-lab-engine/stargazers"><img src="https://img.shields.io/github/stars/postgres-ai/database-lab-engine?style=social&color=white" alt="GitHub stars"></a>  
+- **[DBLab Engine (`postgres-ai/database-lab-engine`)](https://github.com/postgres-ai/database-lab-engine)** <a href="https://github.com/postgres-ai/database-lab-engine/stargazers"><img src="https://img.shields.io/github/stars/postgres-ai/database-lab-engine?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source thin-cloning engine using ZFS/LVM copy-on-write snapshots to provision multi-terabyte PostgreSQL database clones in seconds for every pull request preview environment.
 
-- **[Gefyra (`gefyrahq/gefyra`)](https://github.com/gefyrahq/gefyra)** <a href="https://github.com/gefyrahq/gefyra/stargazers"><img src="https://img.shields.io/github/stars/gefyrahq/gefyra?style=social&color=white" alt="GitHub stars"></a>  
+- **[Gefyra (`gefyrahq/gefyra`)](https://github.com/gefyrahq/gefyra)** <a href="https://github.com/gefyrahq/gefyra/stargazers"><img src="https://img.shields.io/github/stars/gefyrahq/gefyra?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source Kubernetes local-to-staging development tool built on WireGuard and `coredns` allowing developers to run local Docker containers seamlessly inside remote staging clusters.
 
-- **[Uffizzi (`UffizziCloud/uffizzi`)](https://github.com/UffizziCloud/uffizzi)** <a href="https://github.com/UffizziCloud/uffizzi/stargazers"><img src="https://img.shields.io/github/stars/UffizziCloud/uffizzi?style=social&color=white" alt="GitHub stars"></a>  
+- **[Uffizzi (`UffizziCloud/uffizzi`)](https://github.com/UffizziCloud/uffizzi)** <a href="https://github.com/UffizziCloud/uffizzi/stargazers"><img src="https://img.shields.io/github/stars/UffizziCloud/uffizzi?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source ephemeral environments engine for Kubernetes and Docker Compose that spins up full-stack preview environments per pull request.
 
 ---
@@ -162,4 +162,4 @@ Thank you for exploring **Awesome Edge Preview & Staging Environments**! If you 
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub star counts are snapshots for reference and may change over time. Always verify current terms on each vendor's or project's official website.
+Pricing, free tier limits, valuations, and GitHub Stars_Counts are snapshots for reference and may change over time. Always verify current terms on each vendor's or project's official website.
